@@ -1,0 +1,5 @@
+flowchart LR
+    WSL["WSL2 终端"] -->|"默认直连"| X["外网超时"]
+    WSL -->|"1. mirrored 镜像网络"| WIN["Windows 代理 / TUN"]
+    WSL -->|"2. export https_proxy"| WIN
+    WIN --> OK["GitHub（HTTP 200）"]

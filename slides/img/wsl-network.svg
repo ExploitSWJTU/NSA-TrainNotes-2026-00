@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750.958 195.15" width="750.958" height="195.15" style="--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="WSL" data-to="X" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="默认直连" points="150.122,93.47500000000001 162.122,93.47500000000001 162.122,58.45 271.292,58.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WSL" data-to="WIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="1. mirrored 镜像网络" points="150.122,102.70000000000002 327.564,102.70000000000002 327.564,113.2 339.564,113.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WSL" data-to="WIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="2. export https_proxy" points="150.122,111.92500000000001 178.122,111.92500000000001 178.122,136 327.564,136 327.564,125.50000000000001 339.564,125.50000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WIN" data-to="OK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="500.815,119.35000000000001 540.815,119.35000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="WSL" data-to="X" data-label="默认直连">
+  <rect x="170.122" y="42.45" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="202.70700000000002" y="57.6" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">默认直连</text>
+</g>
+<g class="edge-label" data-from="WSL" data-to="WIN" data-label="1. mirrored 镜像网络">
+  <rect x="188.498" y="86.70000000000002" width="115.066" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="246.031" y="101.85000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">1. mirrored 镜像网络</text>
+</g>
+<g class="edge-label" data-from="WSL" data-to="WIN" data-label="2. export https_proxy">
+  <rect x="186.122" y="120" width="117.44200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="244.84300000000002" y="135.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">2. export https_proxy</text>
+</g>
+<g class="node" data-id="WSL" data-label="WSL2 终端" data-shape="rectangle">
+  <rect x="40" y="84.25" width="110.122" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="95.061" y="102.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">WSL2 终端</text>
+</g>
+<g class="node" data-id="X" data-label="外网超时" data-shape="rectangle">
+  <rect x="271.292" y="40" width="101.22999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="321.907" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">外网超时</text>
+</g>
+<g class="node" data-id="WIN" data-label="Windows 代理 / TUN" data-shape="rectangle">
+  <rect x="339.564" y="100.9" width="161.251" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="420.1895" y="119.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Windows 代理 / TUN</text>
+</g>
+<g class="node" data-id="OK" data-label="GitHub（HTTP 200）" data-shape="rectangle">
+  <rect x="540.815" y="100.9" width="170.14299999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="625.8865000000001" y="119.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">GitHub（HTTP 200）</text>
+</g>
+</svg>
