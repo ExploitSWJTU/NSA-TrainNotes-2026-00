@@ -15,7 +15,7 @@
 .reveal h2,
 .reveal h3,
 .reveal h4 {
-    font-family: 'Lato', 'SimHei', 'STXihei', 'Sans Serif';
+    font-family: 'Lato', 'Noto Sans CJK SC', 'SimHei', 'STXihei', sans-serif;
     font-weight: 400;
 }
 
@@ -23,7 +23,7 @@
 .reveal li,
 .reveal center {
     font-size: 25px;
-    font-family: 'Lato', 'STHeiti', 'SimHei', 'Sans Serif';
+    font-family: 'Lato', 'Noto Sans CJK SC', 'STHeiti', 'SimHei', sans-serif;
 }
 
 .reveal li+li {
@@ -46,7 +46,7 @@
 
 .reveal table {
     font-size: 24px;
-    font-family: 'Lato', 'STHeiti', 'SimHei', 'Sans Serif';
+    font-family: 'Lato', 'Noto Sans CJK SC', 'STHeiti', 'SimHei', sans-serif;
     margin-top: 12px;
     margin-bottom: 12px;
 }
@@ -121,7 +121,7 @@
 }
 
 .reveal code {
-    font-family: 'Inconsolata', 'STKaiti', 'KaiTi', 'Sans Serif', Monospace;
+    font-family: 'Inconsolata', 'Noto Sans Mono CJK SC', 'Noto Sans CJK SC', 'STKaiti', 'KaiTi', monospace;
 }
 
 .reveal .middle blockquote {
@@ -137,7 +137,7 @@
 
 .reveal blockquote p,
 .reveal blockquote li {
-    font-family: 'Lato', 'STKaiti', 'KaiTi', 'Sans Serif';
+    font-family: 'Lato', 'Noto Sans CJK SC', 'STKaiti', 'KaiTi', sans-serif;
 }
 
 section .center {
