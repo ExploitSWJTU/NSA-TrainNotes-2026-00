@@ -195,7 +195,9 @@ rikka@DESKTOP:~$
 拿到协会的 Git 仓库链接，想在终端里拉取并查看内容：
 
 ```bash
-git clone https://github.com/ExploitSWJTU/NSA-TrainNotes-2026-00
+git clone https://gitee.com/weedy233/nsa-train-notes-2026-00
+# 有代理环境的可以使用下面这条，否则请直接使用上面这条。两命令效果一致，二选一操作即可
+# git clone https://github.com/ExploitSWJTU/NSA-TrainNotes-2026-00-lab
 ls
 ```
 
@@ -564,7 +566,9 @@ curl -I https://github.com    # 看到 HTTP/2 200 即打通
 从协会仓库克隆题目（链接见群内通知；断网可用离线压缩包 `linux101-lab.tar.gz`）：
 
 ```bash
-git clone https://github.com/ExploitSWJTU/NSA-TrainNotes-2026-00
+git clone https://gitee.com/weedy233/nsa-train-notes-2026-00
+# 有代理环境的可以使用下面这条，否则请直接使用上面这条。两命令效果一致，二选一操作即可
+# git clone https://github.com/ExploitSWJTU/NSA-TrainNotes-2026-00-lab
 ```
 
 ```text
