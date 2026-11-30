@@ -4,7 +4,8 @@ SWJTU NSA 2026 新生培训 Part0 幻灯片源码与配套练习。
 
 ```bash
 uv sync    # 同步依赖
-uv run dev # 启动开发
+uv run dev # 启动开发预览
+uv run pdf # 导出 PDF 到 dist/talk.pdf
 ```
 
 浏览器访问 `http://127.0.0.1:8000/` 即可预览（导出 PDF 请访问 `http://127.0.0.1:8000/?print-pdf`）。

@@ -1,0 +1,34 @@
+name: Build Slides & PDF
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Build HTML slides and export PDF
+        run: |
+          uv run pdf
+          tar -czf dist/slides-dist.tar.gz -C slides dist
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-101-slides
+          path: |
+            dist/talk.pdf
+            dist/slides-dist.tar.gz
